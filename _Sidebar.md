@@ -1,8 +1,8 @@
 Home
 
-Installation
-* Installation
-* Update
+[Installation](https://github.com/mylinuxforwork/hyprland-starter/wiki/Installation)
+* [Installation](https://github.com/mylinuxforwork/hyprland-starter/wiki/Installation)
+* [Update](https://github.com/mylinuxforwork/hyprland-starter/wiki/Update)
 * Folder Structure
 
 Usage and Configuration
