@@ -4,9 +4,9 @@
 
 The installation script will create a backup from configurations of your .config folder that will be overwritten from the installation procedure.
 
-![image](https://github.com/mylinuxforwork/hyprland-starter/assets/145253254/800ab2d8-dc78-4b41-8dbc-175d90c539b0)
-
 > For NVIDIA users: Please find more information in the Hyprland Wiki https://wiki.hyprland.org/Nvidia/
+
+![image](https://github.com/mylinuxforwork/hyprland-starter/assets/145253254/800ab2d8-dc78-4b41-8dbc-175d90c539b0)
 
 ## Installation (Recommended)
 
