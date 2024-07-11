@@ -10,6 +10,7 @@ Usage and Configuration
 * [Key Bindings](https://github.com/mylinuxforwork/hyprland-starter/wiki/Keybindings)
 * Change default applications
 * Waybar
+* [Wallpapers](https://github.com/mylinuxforwork/hyprland-starter/wiki/Wallpapers)
 * [Hyprland and NVIDIA](https://github.com/mylinuxforwork/hyprland-starter/wiki/Hyprland-and-NVIDIA)
 * [Protect your customizations](https://github.com/mylinuxforwork/hyprland-starter/wiki/Protect-your-customizations)
 
