@@ -15,7 +15,7 @@ Usage and Configuration
 * [Protect your customizations](https://github.com/mylinuxforwork/hyprland-starter/wiki/Protect-your-customizations)
 
 ML4W Apps
-* ML4W Hyprland Settings App
+* [ML4W Hyprland Settings App](https://github.com/mylinuxforwork/hyprland-starter/wiki/ML4W-Hyprland-Settings-App)
 
 Troubleshooting
 * Troubleshooting
