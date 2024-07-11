@@ -1,6 +1,6 @@
 [Home](https://github.com/mylinuxforwork/hyprland-starter/wiki)
 
-[Installation](https://github.com/mylinuxforwork/hyprland-starter/wiki/Installation)
+Installation
 * [Installation](https://github.com/mylinuxforwork/hyprland-starter/wiki/Installation)
 * [Update](https://github.com/mylinuxforwork/hyprland-starter/wiki/Update)
 * [Folder Structure](https://github.com/mylinuxforwork/hyprland-starter/wiki/Folder-Structure)
