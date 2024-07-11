@@ -1,6 +1,6 @@
 An advanced configuration of Hyprland for selected Linux based distributions. This package includes an installation script to install and setup the required components.
 
-Screenshot
+![image](https://github.com/mylinuxforwork/hyprland-starter/assets/145253254/0e6b3bcd-7b60-4d11-a7c4-7fc3ad708adf)
 
 > PLEASE NOTE: Every Linux distribution and setup can be different. Therefore, I cannot guarantee that the installation will work everywhere. Installation on your own risk.
 
