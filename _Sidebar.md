@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/mylinuxforwork/hyprland-starter/wiki)
 
 [Installation](https://github.com/mylinuxforwork/hyprland-starter/wiki/Installation)
 * [Installation](https://github.com/mylinuxforwork/hyprland-starter/wiki/Installation)
