@@ -6,8 +6,13 @@ The installation of the dotfiles is based on rsync. And rsync offers a way to de
 
 You can create a file ml4w-exclude.txt in your home directory and list all files and folders that you want to protect to get overwritten. The file could look like that:
 
-`*.config/waybar/modules.json`
-`*.config/ml4w/scripts`
+```
+*.config/waybar/modules.json
+*.config/ml4w/scripts
+```
+This list will protect the file modules.json within the ~/.config/waybar folder and the whole folder ~/.config/ml4w/scripts
+
+> Please be aware that you maybe miss new features if you protect many files at the same time. The latest ML4W Hyprland Starter package is always available for you in ~/ml4w
 
 
 
