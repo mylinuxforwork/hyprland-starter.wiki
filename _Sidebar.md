@@ -6,7 +6,7 @@
 * [Folder Structure](https://github.com/mylinuxforwork/hyprland-starter/wiki/Folder-Structure)
 
 Usage and Configuration
-* Launch Hyprland
+* [Launch Hyprland](https://github.com/mylinuxforwork/hyprland-starter/wiki/Launch-Hyprland)
 * [Key Bindings](https://github.com/mylinuxforwork/hyprland-starter/wiki/Keybindings)
 * Change default applications
 * Waybar
