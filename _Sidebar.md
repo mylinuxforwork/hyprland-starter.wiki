@@ -11,6 +11,7 @@ Usage and Configuration
 * Change default applications
 * Waybar
 * Hyprland and NVIDIA
+* 
 
 ML4W Apps
 * ML4W Hyprland Settings App
