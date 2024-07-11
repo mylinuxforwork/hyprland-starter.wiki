@@ -11,7 +11,7 @@ Usage and Configuration
 * Change default applications
 * Waybar
 * Hyprland and NVIDIA
-* 
+* [Protect your customizations](https://github.com/mylinuxforwork/hyprland-starter/wiki/Protect-your-customizations)
 
 ML4W Apps
 * ML4W Hyprland Settings App
