@@ -7,6 +7,7 @@ Home
 
 Usage and Configuration
 * Launch Hyprland
+* [Key Bindings](https://github.com/mylinuxforwork/hyprland-starter/wiki/Keybindings)
 * Change default applications
 * Waybar
 * Hyprland and NVIDIA
