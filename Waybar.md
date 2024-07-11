@@ -1,10 +1,10 @@
 Waybar is the statusbar shipped with the ML4W Hyprland Starter Package. Several modules are already included and pre-configured.
 
-** Reload waybar
+## Reload waybar
 
 After customizing the waybar configuration you have to reload waybar. You can do this easily with the key binding <kbd>SUPER</kbd></kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd>
 
-** Manage the Quicklinks
+## Manage the Quicklinks
 
 The icons right to the Apps button are quicklinks. Quicklinks are icons with a click command. You can manage your own custom setup of quicklinks in the file ~/.config/ml4w/settings/waybar-quicklinks.json
 
