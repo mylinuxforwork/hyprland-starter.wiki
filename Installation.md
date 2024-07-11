@@ -6,6 +6,8 @@ The installation script will create a backup from configurations of your .config
 
 ![image](https://github.com/mylinuxforwork/hyprland-starter/assets/145253254/800ab2d8-dc78-4b41-8dbc-175d90c539b0)
 
+> For NVIDIA users: Please find more information in the Hyprland Wiki https://wiki.hyprland.org/Nvidia/
+
 ## Installation (Recommended)
 
 The easiest way is to use the setup.sh script. The script will download all files from GitHub and start the installation.
