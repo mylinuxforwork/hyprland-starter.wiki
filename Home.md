@@ -1,21 +1,20 @@
-An advanced configuration of Hyprland for selected Linux based distributions. This package includes an installation script to install and setup the required components.
+# ML4W Hyprland Starter 2.0
 
-![image](https://github.com/mylinuxforwork/hyprland-starter/assets/145253254/0e6b3bcd-7b60-4d11-a7c4-7fc3ad708adf)
+> [!IMPORTANT]
+> These dotfiles are currently being revised and updated. This can lead to side effects during the installation or update.
 
-> PLEASE NOTE: Every Linux distribution and setup can be different. Therefore, I cannot guarantee that the installation will work everywhere. Installation on your own risk.
+![hyprland-starter20](https://github.com/user-attachments/assets/71e387ff-68a6-4c4d-a98c-6d6a86fb900e)
 
-## Latest Features
+The ML4W Hyprland Starter package is the perfect starting point for your Hyprland customization experiments. The Hyprland Starter configuration works on all Linux distributions that support the dynamic tiling window manager Hyprland.
 
-You can find the latest features in the CHANGELOG.
+You can find configurations here: https://github.com/mylinuxforwork/hyprland-starter/tree/main/dotfiles
 
 ## Supported distributions
 
-The following distributions are supported:
+The following distributions are supported with a dedicated setup:
 
 * Arch Linux based
 * Fedora Linux
-
-> For Manjaro users: Hyprland and required packages are under ongoing development. That's why it could be possible that some packages are not immediatly available on Manjaro. But usually, the packages will be published later. Maybe you can install required packages manually.
 
 ## Main packages
 
