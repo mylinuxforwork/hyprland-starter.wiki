@@ -1,40 +1,39 @@
-## Before you start
 
-> PLEASE BACKUP YOUR EXISTING .config FOLDER WITH YOUR DOTFILES BEFORE STARTING THE SCRIPTS FOR INITIAL INSTALLTION.
+## Installation
 
-The installation script will create a backup from configurations of your .config folder that will be overwritten from the installation procedure.
+You can install the ML4W Hyprland Starter easily with the Dotfiles Installer from an existing Window Manager or Desktop Environment.
 
-> For NVIDIA users: Please find more information in the Hyprland Wiki https://wiki.hyprland.org/Nvidia/
+[<img src="https://github.com/user-attachments/assets/9202fa55-83fa-4e9f-8804-06fb6404d128">](https://github.com/mylinuxforwork/dotfiles-installer)
 
-![image](https://github.com/mylinuxforwork/hyprland-starter/assets/145253254/800ab2d8-dc78-4b41-8dbc-175d90c539b0)
-
-## Installation (Recommended)
-
-The easiest way is to use the setup.sh script. The script will download all files from GitHub and start the installation.
-
-Just copy/enter the following command into your terminal.
+Copy the following url into the Dotfiles Installer.
 
 ```
-bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/hyprland-starter/main/setup.sh)
+https://raw.githubusercontent.com/mylinuxforwork/hyprland-starter/main/hyprland-starter.dotinst
 ```
 
-Or you clone the repository and start the installation with these commands:
+Please run the setup script offered by the Dotfiles Installer to install all dependencies. If your distribution is not supported, please install the following dependencies manually:
 
-```
-# git is required
-sudo pacman -S git
+- hyprland
+- waybar
+- rofi-wayland
+- kitty
+- dunst
+- thunar
+- xdg-desktop-portal-hyprland
+- qt5-wayland
+- qt6-wayland
+- hyprpaper
+- hyprlock
+- firefox
+- ttf-font-awesome
+- vim
+- fastfetch
+- ttf-fira-sans
+- ttf-fira-code
+- ttf-firacode-nerd
+- jq
+- brightnessctl
+- networkmanager
+- wireplumber
 
-# Change into your Downloads directory
-cd ~/Downloads
-
-# Clone the packages
-git clone --depth 1 https://github.com/mylinuxforwork/hyprland-starter.git
-
-# You can also download the files and unzip it into your home folder
-
-# Change into the folder
-cd hyprland-starter
-
-# Start the script
-./install.sh
-```
+> Hyprland does not officially support NVIDIA hardware. But many users have reported a successful installation. Please read: https://wiki.hyprland.org/Nvidia/
