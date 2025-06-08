@@ -18,7 +18,7 @@ The following distributions are supported with a dedicated setup:
 
 ## Main packages
 
-* Terminal: alacritty
+* Terminal: kitty
 * Launch Menus: Rofi (Wayland)
 * Browsers: Firefox
 * Filemanager: Thunar
