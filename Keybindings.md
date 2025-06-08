@@ -1,6 +1,6 @@
 The installation includes a specific set of pre-defined key bindings for Hyprland:
 
-- <kbd>SUPER</kbd> + <kbd>RETURN</kbd> to start terminal alacritty
+- <kbd>SUPER</kbd> + <kbd>RETURN</kbd> to start terminal kitty
 - <kbd>SUPER</kbd> + <kbd>Q</kbd> to quit an application
 - <kbd>SUPER</kbd> + <kbd>B</kbd> to start browser
 - <kbd>SUPER</kbd> + <kbd>M</kbd> to exit Hyprland
